@@ -1,0 +1,226 @@
+{
+  "meta": {
+    "title": "AI Audit",
+    "period": "2026",
+    "sources": [
+      "chatgpt",
+      "claude",
+      "notes"
+    ],
+    "sample": true,
+    "summary": "Most of the year went on writing, research and learning to trade. The same five jobs came back every month."
+  },
+  "numbers": {
+    "tiles": [
+      {
+        "value": 412,
+        "label": "messages you typed"
+      },
+      {
+        "value": 138,
+        "label": "chats"
+      },
+      {
+        "value": 121,
+        "label": "active days"
+      },
+      {
+        "value": 9,
+        "label": "longest streak in days"
+      }
+    ],
+    "by_month": {
+      "2026-01": 22,
+      "2026-02": 31,
+      "2026-03": 28,
+      "2026-04": 35,
+      "2026-05": 30,
+      "2026-06": 41,
+      "2026-07": 26,
+      "2026-08": 33,
+      "2026-09": 47,
+      "2026-10": 39,
+      "2026-11": 44,
+      "2026-12": 36
+    },
+    "footnote": "Example numbers. Your report uses counts from your own exports."
+  },
+  "topics": [
+    {
+      "title": "Writing and editing posts",
+      "share": 31,
+      "line": "Rewrites, hooks and thread outlines."
+    },
+    {
+      "title": "Research on coins and markets",
+      "share": 24,
+      "line": "Reading docs, comparing protocols, checking claims."
+    },
+    {
+      "title": "Learning trading basics",
+      "share": 19,
+      "line": "Risk, candles, support and resistance."
+    },
+    {
+      "title": "Building small bots",
+      "share": 15,
+      "line": "Prompts and skills for repeat jobs."
+    },
+    {
+      "title": "Admin and email",
+      "share": 11,
+      "line": "Replies, invoices, scheduling."
+    }
+  ],
+  "automate": [
+    {
+      "task": "Rewrite a rough post in my voice",
+      "times": 23,
+      "evidence": "23 messages across 17 chats asking for a rewrite, a tighter hook or a shorter version.",
+      "job": "Take one rough post and return one rewrite in the saved voice, plus one alternative hook.",
+      "inputs": "The rough post, pasted in.",
+      "output": "The rewrite, the alternative hook, and one line on what changed.",
+      "never": "Post, schedule or invent numbers.",
+      "approval": "Nothing. It only returns text.",
+      "skill": "---\nname: rewrite-post\ndescription: Rewrite one rough post in my saved voice. Use when I paste a draft and ask for a rewrite.\n---\n# Rewrite post\n\n1. Read the draft. Keep my capitalisation.\n2. Return one rewrite in my voice and one alternative first line.\n3. Add one line saying what changed.\n4. Keep every number from the draft. If a number looks wrong, flag it.\n5. Never post or schedule anything."
+    },
+    {
+      "task": "Summarise a project doc before research",
+      "times": 14,
+      "evidence": "14 chats starting with a pasted whitepaper or docs page.",
+      "job": "Turn one project doc into a one-page brief with the claims that need checking.",
+      "inputs": "One doc or link text.",
+      "output": "What it does, who uses it, how it makes money, and a list of claims to verify with the source line for each.",
+      "never": "Say whether to buy or sell anything.",
+      "approval": "Nothing. It only writes the brief.",
+      "skill": "---\nname: project-brief\ndescription: Turn one project doc into a one-page research brief. Use when I paste a whitepaper or docs page.\n---\n# Project brief\n\n1. Read the doc.\n2. Write: what it does, who uses it, how it makes money.\n3. List each claim worth checking, with the line from the doc it came from.\n4. Mark anything the doc does not say as not stated.\n5. Do not give a buy or sell view."
+    },
+    {
+      "task": "Turn meeting notes into a to-do list",
+      "times": 9,
+      "evidence": "9 chats with pasted notes ending in 'what do I need to do'.",
+      "job": "Turn one set of notes into a to-do list with owners and dates.",
+      "inputs": "Pasted notes.",
+      "output": "Tasks, owner, due date if stated, and open questions.",
+      "never": "Send the list to anyone.",
+      "approval": "Before sharing the list anywhere.",
+      "skill": "---\nname: notes-to-tasks\ndescription: Turn pasted notes into a to-do list. Use when I paste notes and ask what needs doing.\n---\n# Notes to tasks\n\n1. Read the notes.\n2. List each task with its owner and due date, only if the notes say them.\n3. List open questions separately.\n4. Never send the list anywhere."
+    }
+  ],
+  "skills": [
+    {
+      "topic": "Position sizing and risk",
+      "times": 11,
+      "evidence": "11 questions like 'how much should I risk' and 'explain R multiples'.",
+      "gap": "You asked for the same explanation in March, June and October, so it has not stuck yet.",
+      "weeks": [
+        "Week 1: learn the formula on paper. Work out 10 examples by hand before asking AI.",
+        "Week 2: do 10 more examples, then ask a tutor bot to mark them and explain each miss.",
+        "Week 3: take 5 past trades or chart examples and write the stop and size before looking at the outcome.",
+        "Week 4: explain position sizing in your own words in under 200 words, and have the tutor find the gaps."
+      ],
+      "check": "You can size a practice trade from a stop level without asking AI for the formula."
+    },
+    {
+      "topic": "Reading support and resistance",
+      "times": 7,
+      "evidence": "7 questions asking where the levels are on a pasted chart.",
+      "gap": "You asked AI to mark levels instead of marking them yourself first.",
+      "weeks": [
+        "Week 1: mark levels on 5 charts before asking AI, then compare.",
+        "Week 2: write why each level matters in one line.",
+        "Week 3: review 5 old charts and see which levels held.",
+        "Week 4: mark levels on 3 new charts and have a tutor mark your reasoning."
+      ],
+      "check": "Your levels match the tutor's on most of 3 new charts, and you can say why."
+    }
+  ],
+  "ledger": [
+    {
+      "project": "Weekly research newsletter draft system",
+      "last_seen": "2026-11-18",
+      "verdict": "Finish this month",
+      "why": "Came up in 12 chats and was still being worked on in November.",
+      "next": "Ship one issue using the saved brief skill."
+    },
+    {
+      "project": "Portfolio tracker spreadsheet",
+      "last_seen": "2026-04-02",
+      "verdict": "Kill permanently",
+      "why": "Started in March, last mentioned in April, replaced by an app in June.",
+      "next": "Write one line on why it stopped, then delete the drafts."
+    },
+    {
+      "project": "Short video series",
+      "last_seen": "2026-09-09",
+      "verdict": "Finish this month",
+      "why": "Three scripts drafted, none recorded.",
+      "next": "Record the first script this week."
+    }
+  ],
+  "leaks": {
+    "workflows": [
+      {
+        "workflow": "Reformatting research notes into a post",
+        "times": 16,
+        "fix": "Save the format as a skill so the notes go in and the post comes out."
+      },
+      {
+        "workflow": "Asking for the same email reply structure",
+        "times": 9,
+        "fix": "Keep one reply template and paste it with the email."
+      }
+    ],
+    "tools": [
+      {
+        "tool": "Two AI subscriptions",
+        "mentions": 6,
+        "overlap": "each other",
+        "action": "Check which one you used in the last 30 days."
+      },
+      {
+        "tool": "Note-taking app and docs",
+        "mentions": 4,
+        "overlap": "each other",
+        "action": "Pick one place for notes."
+      }
+    ],
+    "note": "Mentions come from your chats. Check your statements before cancelling anything."
+  },
+  "plan": {
+    "goal": "Spend less time on repeat work and learn risk properly.",
+    "blocks": [
+      {
+        "when": "Days 1 to 30",
+        "focus": "Automate the top repeat job",
+        "steps": [
+          "Save the rewrite skill and use it for every draft.",
+          "Run it by hand 5 times and fix the skill after each miss."
+        ],
+        "done_when": "The rewrite skill gives a usable draft first time."
+      },
+      {
+        "when": "Days 31 to 60",
+        "focus": "Close the risk gap",
+        "steps": [
+          "Follow the 30-day risk drill plan.",
+          "Finish the newsletter draft system."
+        ],
+        "done_when": "You pass the day 30 check and one issue is out."
+      },
+      {
+        "when": "Days 61 to 90",
+        "focus": "Cut the leaks",
+        "steps": [
+          "Check the overlapping subscriptions and cancel one.",
+          "Review the ledger and kill anything still quiet."
+        ],
+        "done_when": "One subscription gone and the ledger has no undecided projects."
+      }
+    ]
+  },
+  "notes": [
+    "All chats in this example are made up.",
+    "Counts in a real report come from scripts/extract.py."
+  ]
+}

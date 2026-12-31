@@ -1,0 +1,17 @@
+# Working files with personal chat history
+work/
+raw/
+redacted/
+*.zip
+
+# OS and editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/

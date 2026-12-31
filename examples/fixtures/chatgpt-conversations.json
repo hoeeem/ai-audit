@@ -1,0 +1,117 @@
+[
+ {
+  "title": "Rewrite my post",
+  "create_time": 1767225600,
+  "mapping": {
+   "a": {
+    "message": {
+     "author": {
+      "role": "system"
+     },
+     "content": {
+      "parts": [
+       ""
+      ]
+     },
+     "create_time": 1767225600
+    }
+   },
+   "b": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "parts": [
+       "Rewrite this post in my voice. My email is jane.doe@example.com and card 4111 1111 1111 1111"
+      ]
+     },
+     "create_time": 1767225601
+    }
+   },
+   "c": {
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "parts": [
+       "Here is a rewrite."
+      ]
+     },
+     "create_time": 1767225602
+    }
+   }
+  }
+ },
+ {
+  "title": "Explain position sizing",
+  "create_time": 1772409600,
+  "mapping": {
+   "b": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "parts": [
+       "Explain position sizing in simple terms. Call me on +44 7700 900123"
+      ]
+     },
+     "create_time": 1772409600
+    }
+   },
+   "c": {
+    "message": {
+     "author": {
+      "role": "assistant"
+     },
+     "content": {
+      "parts": [
+       "Position sizing is..."
+      ]
+     },
+     "create_time": 1772409601
+    }
+   }
+  }
+ },
+ {
+  "title": "Rewrite my post again",
+  "create_time": 1775001600,
+  "mapping": {
+   "b": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "parts": [
+       "Rewrite this post in my voice"
+      ]
+     },
+     "create_time": 1775001600
+    }
+   }
+  }
+ },
+ {
+  "title": "Rewrite",
+  "create_time": 1777593600,
+  "mapping": {
+   "b": {
+    "message": {
+     "author": {
+      "role": "user"
+     },
+     "content": {
+      "parts": [
+       "Rewrite this post in my voice"
+      ]
+     },
+     "create_time": 1777593600
+    }
+   }
+  }
+ }
+]

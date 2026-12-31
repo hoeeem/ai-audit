@@ -1,0 +1,31 @@
+[
+ {
+  "uuid": "c1",
+  "name": "Portfolio tracker idea",
+  "created_at": "2026-03-02T10:00:00Z",
+  "chat_messages": [
+   {
+    "sender": "human",
+    "text": "I want to start a portfolio tracker spreadsheet. Sort code 12-34-56 account 12345678",
+    "created_at": "2026-03-02T10:00:00Z"
+   },
+   {
+    "sender": "assistant",
+    "text": "Let's plan it.",
+    "created_at": "2026-03-02T10:00:05Z"
+   }
+  ]
+ },
+ {
+  "uuid": "c2",
+  "name": "API key problem",
+  "created_at": "2026-05-02T10:00:00Z",
+  "chat_messages": [
+   {
+    "sender": "human",
+    "text": "why does my key sk-proj-abcdefghijklmnopqrstuvwxyz1234 fail",
+    "created_at": "2026-05-02T10:00:00Z"
+   }
+  ]
+ }
+]
